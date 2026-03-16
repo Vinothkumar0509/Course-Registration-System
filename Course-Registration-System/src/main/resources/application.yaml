@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: Course-Registration-System
+
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/course_reg_sys
+    username: root
+    password: vinolancy
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
